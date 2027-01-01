@@ -28,3 +28,10 @@ caelum/
 ├── LICENSE
 └── README.md
 ```
+
+## Installation
+
+```bash
+git clone https://github.com/7bryan/caelum
+cd caelum
+```
